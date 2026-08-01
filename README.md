@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # INEGI API
 
 Cliente Python para la API interna del Banco de Indicadores del INEGI.
@@ -140,3 +141,6 @@ inegi_api/
 ## Licencia
 
 Pendiente.
+=======
+# inegi_api
+>>>>>>> 1dc667ac4bd1db270367f40de29277f08f9d39a9
